@@ -1,0 +1,13 @@
+---
+- name: Mettre à jour la liste des paquets apt
+  apt:
+    update_cache: yes
+
+- name: Installer les paquets de base
+  apt:
+    name:
+      - software-properties-common
+      - curl
+      - unzip
+      - git
+    state: present

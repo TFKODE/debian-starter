@@ -1,0 +1,23 @@
+---
+- name: Installer UFW et Fail2Ban
+  apt:
+    name:
+      - ufw
+      - fail2ban
+    state: present
+    update_cache: yes
+
+- name: Autoriser SSH via le pare-feu
+  ufw:
+    rule: allow
+    name: OpenSSH
+
+- name: Activer UFW
+  ufw:
+    state: enabled
+
+- name: S'assurer que Fail2Ban est actif
+  service:
+    name: fail2ban
+    state: started
+    enabled: true

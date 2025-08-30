@@ -1,0 +1,16 @@
+---
+- name: Installer Redis Server
+  apt:
+    name: redis-server
+    state: present
+    update_cache: yes
+
+- name: Activer Redis au démarrage
+  systemd:
+    name: redis-server
+    enabled: true
+
+- name: S'assurer que Redis est démarré
+  service:
+    name: redis-server
+    state: started

@@ -1,0 +1,13 @@
+---
+- name: Configuration de base Debian
+  hosts: all
+  become: true
+
+  roles:
+    # - common
+    - python
+    - apache
+    # - nginx       
+    - mysql
+    - redis
+    - security

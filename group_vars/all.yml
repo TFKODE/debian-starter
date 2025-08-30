@@ -1,0 +1,7 @@
+---
+# Variables globales pour tous les hôtes
+
+apache_port: 80
+nginx_port: 80
+
+mysql_root_password: "ChangeMoi123!"

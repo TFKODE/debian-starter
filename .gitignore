@@ -1,0 +1,38 @@
+# Ignore Ansible caches et fichiers temporaires
+.ansible/
+*.retry
+
+# Ignore fichiers de log et lock temporaires
+*.log
+*.lock
+
+# Ignore dossiers système courants
+.DS_Store
+Thumbs.db
+
+# Ignore fichiers d'environnement virtuel Python (si tu en crées un)
+venv/
+.env/
+__pycache__/
+
+# Ignore fichiers d'éditeur courants
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Ignore fichiers secrets ou clés privées (si tu en as)
+*.pem
+*.key
+*.crt
+
+# Ignore inventaire ou variables sensibles (optionnel, adapte selon)
+# inventory/hosts
+# group_vars/*.yml
+
+# Ne pas ignorer les dossiers et fichiers importants du projet
+!inventory/
+!group_vars/
+!roles/
+!playbook.yml
+!README.md

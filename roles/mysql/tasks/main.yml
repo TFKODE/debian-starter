@@ -1,0 +1,16 @@
+---
+- name: Installer MariaDB Server
+  apt:
+    name: mariadb-server
+    state: present
+    update_cache: yes
+
+- name: Activer MariaDB au démarrage
+  systemd:
+    name: mariadb
+    enabled: true
+
+- name: S'assurer que MariaDB est démarré
+  service:
+    name: mariadb
+    state: started
